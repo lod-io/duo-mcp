@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lod-energy": {
+      "url": "https://chat.duo.lod.io/mcp",
+      "auth": {
+        "CLIENT_ID": "cursor"
+      }
+    }
+  }
+}

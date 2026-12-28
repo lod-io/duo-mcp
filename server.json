@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.lod/duo",
+  "title": "LōD Duo",
+  "description": "Electricity market data from 9 North American markets, plus LōD workspace tools, for AI assistants.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.duo.lod.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chat.duo.lod.io/mcp"
+    }
+  ]
+}

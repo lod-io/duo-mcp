@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lod-energy": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://chat.duo.lod.io/mcp"
+      ]
+    }
+  }
+}

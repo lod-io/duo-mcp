@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "lod-energy": {
+      "type": "http",
+      "url": "https://chat.duo.lod.io/mcp",
+      "oauth": {
+        "clientId": "vscode"
+      }
+    }
+  }
+}

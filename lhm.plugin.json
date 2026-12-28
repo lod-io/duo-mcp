@@ -1,0 +1,22 @@
+{
+  "identifier": "lod-duo-mcp",
+  "name": "LōD Duo",
+  "version": "1.0.0",
+  "description": "Electricity market data from 9 North American markets (ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISO-NE, IESO, AESO), plus LōD workspace tools, for AI assistants.",
+  "author": "LōD Technologies",
+  "authorUrl": "https://github.com/lod-io",
+  "homepage": "https://docs.duo.lod.io/",
+  "cloudEndpoint": "https://chat.duo.lod.io/mcp",
+  "category": "tools",
+  "tags": [
+    "electricity",
+    "energy",
+    "ercot",
+    "pjm",
+    "miso",
+    "caiso",
+    "lmp",
+    "grid-data",
+    "mcp"
+  ]
+}
